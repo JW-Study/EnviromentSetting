@@ -1,0 +1,5 @@
+MPI_ROOT="${MPI_ROOT:-$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)}"
+export MPI_HOME="${MPI_ROOT}/mpi/mpich-4.3.2"
+export PATH="${MPI_HOME}/bin:${PATH}"
+export LD_LIBRARY_PATH="${MPI_HOME}/lib:${LD_LIBRARY_PATH:-}"
+echo "[MPI] MPICH 4.3.2 loaded: ${MPI_HOME}"

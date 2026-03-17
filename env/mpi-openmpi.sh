@@ -1,0 +1,5 @@
+MPI_ROOT="${MPI_ROOT:-$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)}"
+export MPI_HOME="${MPI_ROOT}/mpi/openmpi-4.1.6"
+export PATH="${MPI_HOME}/bin:${PATH}"
+export LD_LIBRARY_PATH="${MPI_HOME}/lib:${MPI_HOME}/lib64:${LD_LIBRARY_PATH:-}"
+echo "[MPI] OpenMPI 4.1.6 loaded"

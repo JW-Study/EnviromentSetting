@@ -1,0 +1,22 @@
+# Local installs / build outputs
+/mpi/
+/python/
+/build/
+
+# Extracted sources (huge)
+/src/openmpi-4.1.6/
+/src/mpich-4.3.2/
+
+# Downloaded tarballs (re-fetched by bootstrap scripts)
+/src/*.tar.gz
+/src/*.tgz
+
+# Common build junk
+config.log
+config.status
+Makefile
+*.o
+*.a
+*.so
+*.so.*
+
